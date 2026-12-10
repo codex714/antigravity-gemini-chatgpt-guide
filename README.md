@@ -38,11 +38,12 @@
 
 <!-- AUTO-INDEX-START -->
 
-> 最近更新：`2026-12-10` · 已收录 **1** 篇实战指南
+> 最近更新：`2026-12-10` · 已收录 **2** 篇实战指南
 
 | # | 文章标题 | 核心看点 |
 |---:|---|---|
 | 01 | [2026 Antigravity 反重力与 Gemini Pro / Ultra 国内订阅避坑指南](docs/01-antigravity-gemini-subscription-guide.md) | 详解 Antigravity 反重力与 Google AI 订阅的关系、国内无外币卡升级流程以及防封号核心原则。 |
+| 02 | [2026 ChatGPT GO / Plus / Pro 与 Codex 额度怎么选？程序员实战对比](docs/02-chatgpt-plus-pro-codex-compare.md) | 对比 ChatGPT GO、Plus、Pro 5X/20X 与 Codex 点数的性价比，帮开发者按真实使用强度精准选型。 |
 
 <!-- AUTO-INDEX-END -->
 
