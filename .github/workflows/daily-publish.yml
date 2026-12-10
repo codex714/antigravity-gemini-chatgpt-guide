@@ -1,0 +1,38 @@
+name: Daily SEO Guide Publish
+
+on:
+  schedule:
+    # 每天北京时间 10:00 (UTC 02:00) 自动发布 1 篇
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    # 支持在 GitHub 网页 Actions 页面点击 "Run workflow" 手动立即测试
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run daily publisher script
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
+          HASHNODE_PUB_ID: ${{ secrets.HASHNODE_PUB_ID }}
+          SITE_URL: "https://cyaichong.com"
+        run: python3 scripts/publish_next.py
+
+      - name: Commit and push published article
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md docs/ queue/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "docs: auto-publish daily AI subscription guide"
+            git push
+          fi
