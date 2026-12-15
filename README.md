@@ -38,7 +38,7 @@
 
 <!-- AUTO-INDEX-START -->
 
-> 最近更新：`2026-12-15` · 已收录 **6** 篇实战指南
+> 最近更新：`2026-12-16` · 已收录 **7** 篇实战指南
 
 | # | 文章标题 | 核心看点 |
 |---:|---|---|
@@ -48,6 +48,7 @@
 | 04 | [没有海外信用卡怎么开 Gemini 与 ChatGPT Plus？4 种主流支付方案安全测评](docs/04-no-overseas-card-ai-payment.md) | 横向测评虚拟卡、美区礼品卡、代充拼车与官网原号自助卡密 4 种方案的安全性、成本与操作难度。 |
 | 05 | [Gemini Pro、Ultra 5X 与 20X 档位深度解析：谁值得升级？](docs/05-gemini-pro-vs-ultra-5x-20x.md) | 从额度上限、Antigravity 反重力体验与月成本三个维度，分析 Gemini Pro 与 Ultra 各档位的真实性价比。 |
 | 06 | [AI 会员充值防封号指南：如何辨别黑卡、拼车号与官网原号直充](docs/06-avoid-black-card-ban-guide.md) | 拆解 AI 会员代充常见封号原因，教你 4 个指标快速识别正规一卡一号直充渠道。 |
+| 07 | [2026 Grok Plus / Premium 美区订阅实测：功能差异与国内升级方法](docs/07-grok-plus-premium-domestic-guide.md) | 介绍 Grok Plus 与 Premium 档位差异、实时资讯检索优势，以及国内无美区信用卡时的自助升级方法。 |
 
 <!-- AUTO-INDEX-END -->
 
